@@ -1,6 +1,10 @@
 ### next
 
-* Added Ruby 4.1 support (#32)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 2.17.0 (28 December 2026)
+
+* Added Ruby 4.1 support ([#32](https://github.com/hausgold/countless/pull/32))
 
 ### 2.16.0 (28 September 2026)
 
